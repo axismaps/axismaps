@@ -1,0 +1,24 @@
+{
+  "status": "ready",
+  "originalFilePath": "videos/inland-equity-grid.mp4",
+  "provider": "mux",
+  "providerMetadata": {
+    "mux": {
+      "uploadId": "MvFMVQB6zk00uairfgHehdbe8X5OZIEtpvAnH1pBQWEQ",
+      "assetId": "H1t6xuKNRNrugk4q4mcJsyMFyqNRQuQmPeUvaYI00qLA",
+      "playbackId": "YwbgKHXc4RBO69O01U7N7zz01oSO00PrLbuL81IZmT00rTU",
+      "thumbnailTime": 33
+    }
+  },
+  "createdAt": 1796048656602,
+  "updatedAt": 1796048670995,
+  "size": 69863636,
+  "sources": [
+    {
+      "src": "https://stream.mux.com/YwbgKHXc4RBO69O01U7N7zz01oSO00PrLbuL81IZmT00rTU.m3u8",
+      "type": "application/x-mpegURL"
+    }
+  ],
+  "poster": "https://image.mux.com/YwbgKHXc4RBO69O01U7N7zz01oSO00PrLbuL81IZmT00rTU/thumbnail.webp",
+  "blurDataURL": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwAQCdASoQAAkAAQAcJQBOgCG8M1FeDfAA/v8oGN/bYm6m+sZxrN5pH9Fr18cP9o3H+NdTlM0nVhOr7TOElvmnX8/ZF77f/X0FZyn8/7ci63wfp8hUfr1xzO1feA9PzbNPRdFzESB4wRTOD0b0tBJez8t38XExz2LZZ9CbiAAAAA=="
+}
